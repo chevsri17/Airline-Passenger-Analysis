@@ -6,4 +6,4 @@ Tech Stack:
 
 Files:
   - airline_logistic_r.ipynb: Python Code for data cleaning, analysis, and visualization
-  - Predicting_Passenger_Satisfcation: Slide Deck
+  - Predicting_Passenger_Satisfcation.pdf: Slide Deck
